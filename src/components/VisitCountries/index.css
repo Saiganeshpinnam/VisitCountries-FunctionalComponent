@@ -1,0 +1,58 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #161624;
+  min-height: 100vh;
+}
+
+.responsive-container {
+  display: flex;
+  flex-direction: column;
+  width: 85%;
+  max-width: 1100px;
+}
+
+.heading {
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-weight: 450;
+  font-size: 24px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.countries-list-items {
+  border: 1px solid #334155;
+  background-color: #1f1f2f;
+  width: 96%;
+  height: 342px;
+  border-radius: 8px;
+  margin: 0px;
+  padding: 0px;
+  max-height: 470px;
+  overflow: auto;
+  list-style-type: none;
+}
+
+.visited-countries-list-items {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0px;
+  padding: 0px;
+  list-style-type: none;
+}
+
+.no-countries-visited-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 45vh;
+}
+
+.no-countries-visited-text {
+  color: #f1f5f9;
+  font-family: 'Roboto';
+  font-size: 20px;
+  line-height: 1.7;
+}

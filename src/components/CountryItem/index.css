@@ -1,0 +1,44 @@
+.each-country-item {
+  display: flex;
+  justify-content: space-between;
+  height: 68px;
+  border-bottom: 1px solid #334155;
+  padding-top: 16px;
+  padding-right: 32px;
+  padding-bottom: 16px;
+  padding-left: 32px;
+}
+
+.country-name {
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0px;
+}
+
+.visited-text {
+  color: #94a3b8;
+  font-family: 'Roboto';
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 0px;
+  margin-right: 13px;
+}
+
+.visit-button {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: #3b82f6;
+  border: none;
+  border-radius: 4px;
+  padding-top: 4px;
+  padding-right: 26px;
+  padding-left: 26px;
+  padding-bottom: 4px;
+  cursor: pointer;
+  outline: none;
+}
